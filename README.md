@@ -1,6 +1,6 @@
 # Welcome
 
-📍 **Geneva, Switzerland** | 🏨 **Founder @ [Ranova](https://www.ranova.ai)**
+📍 **Geneva, Switzerland** | 🏨 **Founder @ [Maia Labs](https://www.maia-labs.ch)**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
