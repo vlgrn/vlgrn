@@ -20,14 +20,13 @@
 ## What I'm Building
 
 - 🏨 **[Ranova](https://www.ranova.ai)** — AI-powered hotel review management across Booking, Google, TripAdvisor & Expedia. Backed by EHL, EPFL & HotellerieSuisse.
-- 🩺 **[Adminds](https://github.com/vlgrn/adminds)** — AI that drafts clinical reports for psychiatrists from session notes.
+- 🩺 **[Maia Labs](https://www.maia-labs.ch)** — AI that drafts insurance reports for psychiatrists from session notes.
 - 🎧 **[wooz](https://github.com/vlgrn/wooz)** — AI DJ for your terminal. Reads what you're working on and plays the Spotify track that fits the vibe. Steer it by chat.
 - 📚 **[ClassAgent](https://github.com/vlgrn/classagent)** — Live class co-pilot. Whisper transcribes the teacher in real time; a multi-agent orchestrator (handoffs + sessions on `openai-agents`) pins study cards — concepts, code, math, Mermaid diagrams — to the student's panel as the lecture unfolds.
 - 🧩 **[RAG Freeride](https://github.com/vlgrn/rag-freeride)** — Modular RAG reference stack: Qdrant vector store, on-prem HuggingFace embeddings, cross-encoder reranking, and a LangGraph agent wired to Claude. Swap any block without touching the others.
 - 👁️ **[Mini V-JEPA](https://github.com/vlgrn/mini-vjepa)** — Minimal V-JEPA implementation from scratch in PyTorch. Self-supervised visual representation learning, stripped to the essentials.
 - 🎯 **[SubSniper](https://github.com/vlgrn/subsniper)** — macOS menu bar app that scans your email with AI to find forgotten subscriptions before they bill you.
 - 🧠 **[YourClaw](https://www.yourclaw.dev)** — Personal AI assistant that lives in Telegram, WhatsApp & more. *(in progress)*
-- 📩 **[LinkedInbox](https://www.linkedinbox.co)** — Analytics for LinkedIn cold outreach — open rates, reply patterns, and what actually converts.
 - 🎛️ **[Mission Control](https://github.com/vlgrn/missioncontrol)** — Native macOS kanban app powered by Claude Code. Chat in the terminal, the board updates live. Your AI task manager.
 
 ## Old EPFL Projects
