@@ -19,8 +19,8 @@
 
 ## What I'm Building
 
-- 🏨 **[Ranova](https://www.ranova.ai)** — AI-powered hotel review management across Booking, Google, TripAdvisor & Expedia. Backed by EHL, EPFL & HotellerieSuisse.
 - 🩺 **[Maia Labs](https://www.maia-labs.ch)** — AI that drafts insurance reports for psychiatrists from session notes.
+- 🏨 **[Ranova](https://www.ranova.ai)** — AI-powered hotel review management across Booking, Google, TripAdvisor & Expedia. Backed by EHL, EPFL & HotellerieSuisse.
 - 🎧 **[wooz](https://github.com/vlgrn/wooz)** — AI DJ for your terminal. Reads what you're working on and plays the Spotify track that fits the vibe. Steer it by chat.
 - 📚 **[ClassAgent](https://github.com/vlgrn/classagent)** — Live class co-pilot. Whisper transcribes the teacher in real time; a multi-agent orchestrator (handoffs + sessions on `openai-agents`) pins study cards — concepts, code, math, Mermaid diagrams — to the student's panel as the lecture unfolds.
 - 🧩 **[RAG Freeride](https://github.com/vlgrn/rag-freeride)** — Modular RAG reference stack: Qdrant vector store, on-prem HuggingFace embeddings, cross-encoder reranking, and a LangGraph agent wired to Claude. Swap any block without touching the others.
